@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="6af02e42-885a-4bd5-aa60-ccf39bb1d264" name="Changes" comment="Learn Track - commit">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Learn Track.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Course.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Enrollment.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Person.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Student.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/exception/EntityNotFoundException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/exception/InvalidInputException.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/CourseService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/EnrollmentService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/StudentService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/ui/Main$Operation.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/ui/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/util/IdGenerator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/util/InputValidator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/Design_Notes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/JVM_Basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/Setup_Instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Course.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Enrollment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/exception/EntityNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/exception/InvalidInputException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/CourseService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/EnrollmentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/ui/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/util/IdGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/util/InputValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/docs/Design_Notes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/docs/JVM_Basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/docs/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/docs/Setup_Instructions.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Course.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Enrollment.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Person.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/exception/EntityNotFoundException.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/exception/InvalidInputException.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/service/CourseService.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/service/EnrollmentService.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/service/StudentService.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/ui/Main.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/util/IdGenerator.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/com/airtribe/learntrack/util/InputValidator.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="3CzdzwN7VoZ4kmOB5WOpDHMMfB2" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.airtribe.learntrack.ui.Main" />
+      <module name="Learn Track" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.airtribe.learntrack.ui.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6af02e42-885a-4bd5-aa60-ccf39bb1d264" name="Changes" comment="" />
+      <created>1777392605199</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777392605199</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="main" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="ma" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Learn Track - commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Learn Track - commit" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Learn_Track$Main.ic" NAME="Main Coverage Results" MODIFIED="1777830152873" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false">
+      <FILTER>com.airtribe.learntrack.ui.*</FILTER>
+    </SUITE>
+  </component>
+</project>
