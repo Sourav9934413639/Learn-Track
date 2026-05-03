@@ -2,45 +2,15 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="6af02e42-885a-4bd5-aa60-ccf39bb1d264" name="Changes" comment="Learn Track - commit">
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Learn Track.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Course.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Enrollment.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Person.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Student.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/exception/EntityNotFoundException.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/exception/InvalidInputException.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/CourseService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/EnrollmentService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/StudentService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/ui/Main$Operation.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/ui/Main.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/util/IdGenerator.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/util/InputValidator.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/Design_Notes.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/JVM_Basics.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/Setup_Instructions.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Course.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Enrollment.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Person.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/entity/Student.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/exception/EntityNotFoundException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/exception/InvalidInputException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/CourseService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/EnrollmentService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/StudentService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/ui/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/util/IdGenerator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/util/InputValidator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/docs/Design_Notes.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/docs/JVM_Basics.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/docs/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/docs/Setup_Instructions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Enrollment.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Enrollment.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Student.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/entity/Student.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/EnrollmentService.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/EnrollmentService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/StudentService.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/service/StudentService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/ui/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/com/airtribe/learntrack/ui/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/docs/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Learn Track/docs/Setup_Instructions.md" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Learn Track/docs/Setup_Instructions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/StudentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/airtribe/learntrack/service/StudentService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

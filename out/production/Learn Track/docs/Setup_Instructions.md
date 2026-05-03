@@ -2,7 +2,7 @@
 
 ## 1. JDK Version Used
 
-* JDK Version: **Java JDK 18.0.2**
+* JDK Version: **Java JDK 18.0.2.1**
 * IDE Used: **IntelliJ IDEA Community Edition**
 * Operating System: **Windows**
 

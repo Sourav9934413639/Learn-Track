@@ -11,8 +11,6 @@ import java.util.List;
 public class StudentService {
 
     private final List<Student> students = new ArrayList<>();
-
-    // ADD STUDENT
     public void addStudent(String firstName,
                            String lastName,
                            String email,
@@ -25,8 +23,6 @@ public class StudentService {
 
         students.add(student);
     }
-
-    // METHOD OVERLOADING
     public void addStudent(String firstName,
                            String lastName,
                            String batch) {
@@ -38,7 +34,6 @@ public class StudentService {
         );
     }
 
-    // LIST STUDENTS
     public void listStudents() {
 
         if(students.isEmpty()){
@@ -48,8 +43,6 @@ public class StudentService {
 
         students.forEach(System.out::println);
     }
-
-    // SEARCH STUDENT
     public Student getStudentById(int id)
             throws EntityNotFoundException {
 
@@ -63,7 +56,6 @@ public class StudentService {
         );
     }
 
-    // DEACTIVATE STUDENT
     public String deactivateStudent(int id)
             throws EntityNotFoundException {
 
@@ -71,18 +63,12 @@ public class StudentService {
         System.out.println(s.getName() + " is deactivated");
         return s.deactivate();
     }
-    // ACTIVATE STUDENT
+
     public String activateStudent(int id)
             throws EntityNotFoundException {
 
         Student s = getStudentById(id);
         System.out.println(s.getName() + " is activated");
         return s.activate();
-    }
-
-    // USED BY OTHER SERVICES
-    public boolean studentExists(int id) {
-        return students.stream()
-                .anyMatch(s -> s.getId() == id);
     }
 }
