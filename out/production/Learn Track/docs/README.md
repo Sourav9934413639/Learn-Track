@@ -46,65 +46,6 @@ com.airtribe.learntrack
 * Java Collections Framework
 
 ---
-
-## ▶️ How to Compile and Run
-
-### Step 1 — Compile Project
-
-Using IntelliJ IDEA:
-
-1. Open project **Learn Track**
-2. Navigate to:
-
-```
-ui/Main.java
-```
-
-3. Right-click → **Run Main**
-
----
-
-### Step 2 — Run Using Terminal (Optional)
-
-Compile:
-
-```
-javac com/airtribe/learntrack/ui/Main.java
-```
-
-Run:
-
-```
-java com.airtribe.learntrack.ui.Main
-```
-
----
-
-## 🖥 Application Features
-
-### Student Management
-
-* Add Student
-* View Students
-* Search Student
-* Activate/Deactivate Student
-* Update Student
-
-### Course Management
-
-* Add Course
-* View Courses
-* Activate/Deactivate Course
-
-### Enrollment Management
-
-* Enroll Student in Course
-* Prevent Duplicate Enrollment
-* View Student Enrollments
-* Complete Enrollment
-* Cancel Enrollment
-
----
 ## Class Diagram
 
 ```mermaid
@@ -208,6 +149,66 @@ Main --> StudentService
 Main --> CourseService
 Main --> EnrollmentService
 ```
+---
+
+## ▶️ How to Compile and Run
+
+### Step 1 — Compile Project
+
+Using IntelliJ IDEA:
+
+1. Open project **Learn Track**
+2. Navigate to:
+
+```
+ui/Main.java
+```
+
+3. Right-click → **Run Main**
+
+---
+
+### Step 2 — Run Using Terminal (Optional)
+
+Compile:
+
+```
+javac com/airtribe/learntrack/ui/Main.java
+```
+
+Run:
+
+```
+java com.airtribe.learntrack.ui.Main
+```
+
+---
+
+## 🖥 Application Features
+
+### Student Management
+
+* Add Student
+* View Students
+* Search Student
+* Activate/Deactivate Student
+* Update Student
+
+### Course Management
+
+* Add Course
+* View Courses
+* Activate/Deactivate Course
+
+### Enrollment Management
+
+* Enroll Student in Course
+* Prevent Duplicate Enrollment
+* View Student Enrollments
+* Complete Enrollment
+* Cancel Enrollment
+
+---
 
 ## 🧠 Concepts Demonstrated
 
