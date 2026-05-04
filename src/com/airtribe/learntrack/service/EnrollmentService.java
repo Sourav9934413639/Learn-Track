@@ -26,40 +26,6 @@ public class EnrollmentService {
         this.courseService = courseService;
     }
 
-    // ==============================
-    // ENROLL STUDENT
-    // ==============================
-//
-//    public void enrollStudent(int studentId, int courseId)
-//            throws EntityNotFoundException {
-//
-//        // Validate student & course
-//        studentService.getStudentById(studentId);
-//        courseService.getCourseById(courseId);
-//
-//        // ❗ Check if student already has ACTIVE enrollment
-//        for (Enrollment e : enrollments) {
-//
-//            if (e.getStudentId() == studentId &&
-//                    e.getStatus().equalsIgnoreCase("ACTIVE")) {
-//
-//                System.out.println(
-//                        "Student already enrolled in another ACTIVE course!");
-//                return;
-//            }
-//        }
-//
-//        // Create new enrollment
-//        enrollments.add(
-//                new Enrollment(
-//                        IdGenerator.getNextEnrollmentId(),
-//                        studentId,
-//                        courseId
-//                )
-//        );
-//
-//        System.out.println("Enrollment successful!");
-//    }
     public String enrollStudent(int studentId, int courseId)
             throws EntityNotFoundException {
 

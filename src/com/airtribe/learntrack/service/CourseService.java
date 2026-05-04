@@ -60,9 +60,4 @@ public class CourseService {
         getCourseById(id).deactivate();
         System.out.println("Course "+getCourseById(id).getCourseName()+ " got deactivated.");
     }
-
-    public boolean courseExists(int id){
-        return courses.stream()
-                .anyMatch(c -> c.getId() == id);
-    }
 }
