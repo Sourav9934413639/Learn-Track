@@ -57,6 +57,8 @@ class Person {
     -String firstName
     -String lastName
     -String email
+    +getId()
+    +getEmail()
     +getName()
 }
 
@@ -86,15 +88,16 @@ class Enrollment {
 %% ================= SERVICES =================
 class StudentService {
     +addStudent()
-    +removeStudent()
-    +updateStudent()
     +listStudents()
     +getStudentById()
+    +deactivateStudent()
+    +activateStudent()
 }
 
 class CourseService {
     +addCourse()
     +listCourses()
+    +getCourseById()
     +activateCourse()
     +deactivateCourse()
 }
@@ -102,6 +105,7 @@ class CourseService {
 class EnrollmentService {
     +enrollStudent()
     +viewEnrollmentsForStudent()
+    +getEnrollment()
     +markCompleted()
     +cancelEnrollment()
 }
@@ -224,4 +228,4 @@ java com.airtribe.learntrack.ui.Main
 
 ## 👨‍💻 Author
 
-Java Learning Project — Learn Track
+Java Learning Project — Learn Track-by Sourav Kumar Sinha

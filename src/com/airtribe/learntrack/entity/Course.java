@@ -7,7 +7,7 @@ public class Course {
     private String description;
     private int durationInWeeks;
     private boolean active;
-
+    //Parameterized Constructor
     public Course(int id, String courseName,
                   String description,
                   int durationInWeeks) {
